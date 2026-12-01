@@ -41,71 +41,7 @@
 
 window.ARTICLES_DATABASE = [
   // --------------------------------------------------------------------------
-  // ARTICLE 1: AUTHORING & PUBLISHING GUIDE
-  // --------------------------------------------------------------------------
-  {
-    id: 'authoring-guide-how-to-write-publish-articles',
-    title: 'Authoring Guide: How to Write, Format, and Publish Engineering Articles on this Website',
-    category: 'Publishing Tutorial',
-    date: 'Aug 2026',
-    readTime: '5 min read',
-    excerpt: 'A complete step-by-step tutorial for Prem Bahadur Rana on authoring, formatting code snippets, embedding photos & videos, and publishing new articles directly to the website via Git.',
-    content: `
-      <h2>1. Overview of the Publishing Workflow</h2>
-      <p>This website uses a dedicated, clean file named <code>articles-data.js</code> to store all your articles. You do not need any external database or complex backend server.</p>
-      <p>Whenever you want to add, edit, or delete an article, you only edit <code>articles-data.js</code>! Follow these four simple steps:</p>
-      <ol style="margin-left: 1.5rem; line-height: 1.8;">
-        <li><strong>Open <code>articles-data.js</code>:</strong> In your editor, open the dedicated article database file.</li>
-        <li><strong>Add or Edit:</strong> Copy the starter template and fill in your technical content.</li>
-        <li><strong>Test Locally:</strong> Check your browser at <code>http://localhost:8080/#articles</code> to verify how it looks.</li>
-        <li><strong>Upload Live:</strong> In your terminal, run <code>./upload.sh "Added new article"</code> to automatically publish live to <strong>premrana.com.np</strong>!</li>
-      </ol>
-
-      <h2>2. Standard Article Attributes</h2>
-      <p>Each article in <code>articles-data.js</code> has these fields:</p>
-      <ul>
-        <li><code>id</code>: A unique lowercase URL-safe slug (e.g. <code>'stm32-ipcc-ipc'</code>).</li>
-        <li><code>title</code>: The academic or technical title of the article.</li>
-        <li><code>category</code>: The primary domain (e.g. <em>'Embedded Systems'</em>, <em>'Silicon VLSI'</em>, <em>'Satellite RF'</em>, <em>'Geomagnetics'</em>, <em>'Computer Vision'</em>).</li>
-        <li><code>date</code>: Month and year of publication (e.g. <code>'Aug 2026'</code>).</li>
-        <li><code>readTime</code>: Estimated reading duration (e.g. <code>'5 min read'</code>).</li>
-        <li><code>excerpt</code>: A concise 1-2 sentence executive summary displayed on the card.</li>
-        <li><code>content</code>: The full body of the article written in clean HTML.</li>
-      </ul>
-
-      <h2>3. How to Format Code Snippets</h2>
-      <p>To include C, Verilog, Python, or shell code snippets, wrap them inside <code>&lt;pre&gt;&lt;code&gt;...&lt;/code&gt;&lt;/pre&gt;</code> tags:</p>
-
-      <pre><code>// Example: STM32 HAL GPIO Configuration in C
-void MX_GPIO_Init(void) {
-    GPIO_InitTypeDef GPIO_InitStruct = {0};
-    __HAL_RCC_GPIOC_CLK_ENABLE();
-    GPIO_InitStruct.Pin = GPIO_PIN_13;
-    GPIO_InitStruct.Mode = GPIO_MODE_OUTPUT_PP;
-    GPIO_InitStruct.Pull = GPIO_NOPULL;
-    GPIO_InitStruct.Speed = GPIO_SPEED_FREQ_LOW;
-    HAL_GPIO_Init(GPIOC, &amp;GPIO_InitStruct);
-}</code></pre>
-
-      <h2>4. Embedding Photos &amp; Videos Inside Your Article</h2>
-      <p>You can embed any photo from your <code>images/</code> folder directly into the article body:</p>
-      <pre><code>&lt;img src="images/EPDM_Board_top.jpeg" alt="EPDM Top Layer" style="width: 100%; border-radius: 6px; margin: 1rem 0;"&gt;
-&lt;p style="font-size: 0.85rem; color: #9ca3af; text-align: center;"&gt;Figure 1: EPDM Quad-Mag Flight PCB top layer showing 4x PNI RM3100 sensors.&lt;/p&gt;</code></pre>
-
-      <p>To embed an uploaded video from your <code>video/</code> folder, use the HTML5 <code>&lt;video&gt;</code> tag:</p>
-      <pre><code>&lt;video controls style="width: 100%; border-radius: 6px; margin: 1rem 0;"&gt;
-    &lt;source src="video/CW_GMSK.mp4" type="video/mp4"&gt;
-&lt;/video&gt;</code></pre>
-
-      <h2>5. Fast One-Click Upload Script</h2>
-      <p>We created a dedicated script named <code>upload.sh</code>. Whenever you edit your articles, simply open your terminal and run:</p>
-      <pre><code>./upload.sh "Publish article on [Your Subject]"</code></pre>
-      <p>The script will automatically check changes, commit them cleanly, and push live to GitHub!</p>
-    `
-  },
-
-  // --------------------------------------------------------------------------
-  // ARTICLE 2: STM32 DUAL-CORE IPCC
+  // ARTICLE 1: STM32 DUAL-CORE IPCC
   // --------------------------------------------------------------------------
   {
     id: 'stm32-dual-core-ipcc',
@@ -179,7 +115,7 @@ void IPCC_C2_RX_IRQHandler(void) {
     category: 'Silicon VLSI',
     date: 'Feb 2026',
     readTime: '7 min read',
-    excerpt: 'Implementing EX-to-EX and MEM-to-EX forwarding paths in Verilog HDL to eliminate pipeline stalls on data dependencies, targeting open-source SkyWater 130nm ASIC fabrication via Tiny Tapeout.',
+    excerpt: 'Implementing EX-to-EX and MEM-to-EX forwarding paths in Verilog HDL to eliminate pipeline stalls on data dependencies, validated on FPGA and prepared for Tiny Tapeout GF180MCU ASIC fabrication.',
     content: `
       <h2>1. The Classical 5-Stage RISC-V Pipeline</h2>
       <p>The user-level RV32I base integer instruction set divides execution into five synchronous stages: Instruction Fetch (IF), Instruction Decode / Register Read (ID), Execute / ALU (EX), Memory Access (MEM), and Writeback (WB).</p>
@@ -199,8 +135,8 @@ always @(*) begin
         forward_a = 2'b00; // No forwarding
 end</code></pre>
 
-      <h2>3. ASIC Synthesis &amp; Cocotb Verification</h2>
-      <p>Using cocotb Python testbenches, the processor was validated against thousands of randomized RISC-V compliance test vectors before physical synthesis with OpenLane on SkyWater 130nm standard cells.</p>
+      <h2>3. FPGA Validation, ASIC Flow &amp; Cocotb Verification</h2>
+      <p>Using Cocotb testbenches and GTKWave simulation, the processor was verified with RISC-V assembly test programs, validated on the AMD/Xilinx Kria KV260 FPGA platform, and prepared through OpenLane / OpenROAD for submission to a Tiny Tapeout GF180MCU fabrication shuttle.</p>
     `
   },
 

@@ -1,0 +1,198 @@
+% ==============================================================================
+% Academic Curriculum Vitae — Prem Bahadur Rana
+% Ready to compile on Overleaf or with pdflatex (standard LaTeX packages only)
+% ==============================================================================
+
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[top=15mm, bottom=15mm, left=16mm, right=16mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{enumitem}
+\usepackage{titlesec}
+\usepackage{tabularx}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+
+% Section heading formatting
+\titleformat{\section}{\large\bfseries\scshape}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+
+\setlist[itemize]{leftmargin=1.4em, itemsep=1.5pt, topsep=2pt, parsep=0pt}
+\setlist[enumerate]{leftmargin=1.8em, itemsep=2pt, topsep=2pt, parsep=0pt}
+
+\begin{document}
+
+% ------------------------------------------------------------------------------
+% HEADER
+% ------------------------------------------------------------------------------
+\begin{center}
+  {\LARGE\bfseries PREM BAHADUR RANA}\\[3pt]
+  {\small Electronics and Communication Engineer \;|\; Embedded Systems \;|\; RISC-V \;|\; FPGA/ASIC \;|\; CubeSat Avionics}\\[4pt]
+  {\small
+    Kathmandu, Nepal \;|\; +977 9761777906 \;|\; \href{mailto:prembdrana999@gmail.com}{prembdrana999@gmail.com}\\
+    Website: \href{https://premrana.com.np/}{premrana.com.np} \;|\;
+    GitHub: \href{https://github.com/PrmBRana}{github.com/PrmBRana} \;|\;
+    LinkedIn: \href{https://linkedin.com/in/prem-bahadur-r-a9726a176}{in/prem-bahadur-r-a9726a176} \;|\;
+    ResearchGate: \href{https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf}{Prem-Bahadur-Rana} \;|\;
+    S2S-2 Project: \href{https://s2s2.antarikchya.org.np/}{s2s2.antarikchya.org.np}
+  }
+\end{center}
+\vspace{-4pt}
+
+% ------------------------------------------------------------------------------
+% PROFILE & ACADEMIC OBJECTIVE
+% ------------------------------------------------------------------------------
+\section{Profile \& Academic Objective}
+Electronics and Communication Engineering graduate (2023) with approximately three years of research and engineering experience in embedded systems, CubeSat avionics, digital hardware design, and RF/SDR communications at Antarikchya Pratisthan Nepal (APN). Experienced in NuttX RTOS flight firmware, dual-core STM32 architectures, Verilog RTL design (five-stage pipelined RV32I RISC-V processor validated on FPGA and submitted to a Tiny Tapeout GF180MCU ASIC shuttle), and software-defined radio links. Seeking admission to a research-oriented, thesis-based Master's program in Electrical and Computer Engineering focusing on RISC-V processor architecture, wireless baseband SoC design, FPGA/ASIC systems, embedded systems, and satellite electronics.
+
+% ------------------------------------------------------------------------------
+% RESEARCH INTERESTS
+% ------------------------------------------------------------------------------
+\section{Research Interests}
+RISC-V Processor Architecture and Custom SoC Design $\cdot$ Wireless Baseband SoC and Digital Signal Processing $\cdot$ FPGA-Based Digital Systems and ASIC Design $\cdot$ Embedded Systems and Real-Time Operating Systems (RTOS) $\cdot$ Satellite Avionics and On-Board Computer Development $\cdot$ RF Communications and Software-Defined Radio (SDR) $\cdot$ VLSI Design and Hardware--Software Co-Design.
+
+% ------------------------------------------------------------------------------
+% EDUCATION
+% ------------------------------------------------------------------------------
+\section{Education}
+\textbf{Khwopa Engineering College, Purbanchal University} \hfill \textit{2018 -- 2023}\\
+\textit{Bachelor of Engineering (B.E.) in Electronics and Communication Engineering} \hfill Bhaktapur, Nepal\\
+CGPA: 3.22 / 4.00
+
+\vspace{4pt}
+\textbf{Grammar Public Secondary School} \hfill \textit{Aug 2016 -- Jul 2018}\\
+\textit{Higher Secondary Education (+2 Science)} \hfill Kathmandu, Nepal\\
+CGPA: 3.10 / 4.00
+
+% ------------------------------------------------------------------------------
+% RESEARCH & ENGINEERING EXPERIENCE
+% ------------------------------------------------------------------------------
+\section{Research \& Engineering Experience}
+\textbf{Antarikchya Pratisthan Nepal (APN) / Nepal Space Foundation} \hfill \textit{2023 -- Present}\\
+\textit{Space Technology and Embedded Systems Engineer} \hfill Kathmandu, Nepal
+
+\vspace{3pt}
+\textbf{1. Slippers2Sat 1U CubeSat --- Magnetometer Payload \& Avionics}
+\begin{itemize}
+  \item Developed a non-boom quad-magnetometer payload integrating four PNI RM3100 sensors (12 measurement channels) for seismo-electromagnetic wave observation.
+  \item Implemented magnetometer calibration, thin-shell sensor configuration, and Undetermined Blind Source Separation (UBSS) processing to mitigate internal spacecraft magnetic noise.
+  \item Developed embedded C and Python firmware for sensor acquisition and data processing; designed multilayer PCBs (up to 6-layer) and mechanical structures in Autodesk Fusion 360.
+  \item Contributed to establishing the low-cost Slippers2Sat satellite assembly cleanroom with custom Fan Filter Units (FFU) at Navodaya Space Systems Laboratory (SSL).
+\end{itemize}
+
+\textbf{2. S2S-2 CubeSat --- On-Board Computer \& Communication Subsystems}
+\begin{itemize}
+  \item Developed multitasking flight firmware in C using NuttX RTOS (threads, semaphores, message passing, and ring buffers) for STM32-based satellite avionics.
+  \item Architected dual-core STM32WL55 (ARM Cortex-M4 and Cortex-M0+) firmware using Inter-Processor Communication Controller (IPCC) channels and shared-memory ring buffers.
+  \item Integrated magnetometers, gyroscopes, and environmental sensors alongside external Flash memory with LittleFS storage, watchdog recovery mechanisms, and UART, SPI, I2C, GPIO, and ADC interfaces.
+  \item Supported communication-board firmware bring-up and satellite--ground-station integration.
+\end{itemize}
+
+\textbf{3. Satellite RF Communications \& Ground Station Development}
+\begin{itemize}
+  \item Implemented and tested CW Morse beacon, GFSK, and GMSK modulation schemes on STM32WL55 with AX.25 packet framing, G3RUH scrambling, and two-way satellite--ground-station command and data exchange.
+  \item Developed end-to-end QPSK digital amateur television and digital video transmission pipelines using Pluto+ SDR, RTL-SDR, GNU Radio, and FFmpeg.
+  \item Characterized RF signals and validated telemetry reception using spectrum analyzers, SDRangel, SDR++, Direwolf, and HS Modem.
+\end{itemize}
+
+\textbf{4. STM32-Based Embedded Systems Development}
+\begin{itemize}
+  \item Developed a custom STM32F427 embedded platform running NuttX RTOS featuring an OpenMV H7 Plus camera data pipeline over SPI/UART and ring-buffer inter-process communication.
+  \item Built peripheral drivers, onboard storage integration, and STM32F103 firmware for quad-magnetometer acquisition systems.
+\end{itemize}
+
+% ------------------------------------------------------------------------------
+% SELECTED PROJECTS
+% ------------------------------------------------------------------------------
+\section{Selected Research \& Engineering Projects}
+\textbf{Five-Stage Pipelined RV32I RISC-V Processor} \hfill \textit{Verilog $\cdot$ FPGA $\cdot$ GF180MCU ASIC}
+\begin{itemize}
+  \item Designed a single-cycle RV32I processor and extended it to a five-stage pipelined architecture with datapath, control logic, bootloader/programming support, and memory-mapped UART, SPI, and GPIO peripherals.
+  \item Verified functionality using RISC-V assembly programs, GTKWave, and Cocotb; validated LED and UART operation on the AMD/Xilinx Kria KV260 FPGA platform.
+  \item Completed ASIC design flow preparation on GF180MCU and submitted the core to the Tiny Tapeout GF180 fabrication shuttle (\href{https://tinytapeout.com/chips/ttgf26a/tt_um_prem_pipeline_test}{ttgf26a / tt\_um\_prem\_pipeline\_test}).
+\end{itemize}
+
+\textbf{Satellite-on-Chip: Low-Power RISC-V Microcontroller for CubeSat Attitude Determination} \hfill \textit{RISC-V $\cdot$ Verilog}
+\begin{itemize}
+  \item Researched a compact, low-power RV32 RISC-V microcontroller architecture for CubeSat attitude determination and attitude-sensor interfacing.
+  \item Explored hardware--software co-design integrating custom programmable digital hardware with small-satellite avionics constraints.
+\end{itemize}
+
+\textbf{STM32WL55 Dual-Core Satellite Communication System} \hfill \textit{STM32WL55JC1/JC2 $\cdot$ Cortex-M4/M0+}
+\begin{itemize}
+  \item Developed dual-core communication firmware using IPCC signaling and shared-memory ring buffers supporting CW, GFSK, and GMSK command and telemetry links verified via SDR and spectrum analysis tools.
+\end{itemize}
+
+\textbf{Pluto+ SDR-Based Digital Video Communication} \hfill \textit{Pluto+ SDR $\cdot$ RTL-SDR $\cdot$ GNU Radio $\cdot$ FFmpeg}
+\begin{itemize}
+  \item Implemented an end-to-end QPSK digital video transmission link using FFmpeg (H.264 / MPEG-TS) and GNU Radio over Pluto+ SDR, with reception and decoding via RTL-SDR V3/V4 and SDRangel.
+\end{itemize}
+
+\textbf{Fresh and Rotten Fruit Detection and Automated Sorting System} \hfill \textit{Raspberry Pi $\cdot$ Python $\cdot$ CNN $\cdot$ YOLO}
+\begin{itemize}
+  \item Built CNN and YOLO-based detection models for fresh and rotten produce classification and integrated inference with servo and stepper motor actuation for automated fruit sorting.
+\end{itemize}
+
+% ------------------------------------------------------------------------------
+% PUBLICATIONS
+% ------------------------------------------------------------------------------
+\section{Publications (\href{https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf}{ResearchGate})}
+\textbf{First-Author Publications}
+\begin{enumerate}
+  \item \textbf{P. B. Rana}, et al., ``Towards Satellite-on-Chip: Nepal's Development of a Low-Power RISC-V RV32 Microcontroller for Attitude Determination in CubeSat,'' \textit{International Astronautical Congress (IAC)}. \href{https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf}{[ResearchGate]}
+  \item \textbf{P. B. Rana}, et al., ``Detection of Seismo-Electromagnetic Waves Using Non-Boom Quad-Mag Technology on Nepal's 1U Slippers2Sat CubeSat.'' \href{https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf}{[ResearchGate]}
+  \item \textbf{P. B. Rana}, et al., ``Comparative Study of Object Detection Models for Fresh and Rotten Apples and Tomatoes: Faster R-CNN, DETR, YOLOv8 and YOLOv12S,'' \href{https://www.researchgate.net/publication/392031828_Comparative_Study_of_Object_Detection_Models_for_Fresh_and_Rotten_Apples_and_Tomatoes_Faster_R-CNN_DETR_YOLOv8_and_YOLOv12S}{DOI: 10.13140/RG.2.2.14818.03521}.
+  \item \textbf{P. B. Rana}, et al., ``Recognition and Separation of Fresh and Rotten Fruits Using YOLO Algorithm,'' \href{https://www.researchgate.net/publication/379986263_Recognition_and_separation_of_fresh_and_rotten_fruits_using_YOLO_algorithm}{DOI: 10.13140/RG.2.2.30219.09762}.
+\end{enumerate}
+
+\textbf{Co-Authored Publications}
+\begin{enumerate}[resume]
+  \item ``Design and Demonstration of a Novel On-Chip Digipeater for Disaster Communication in Nepal's Middle School 1U CubeSat, Slippers2Sat.''
+  \item ``Improvement of Ground Segment Reliability in Emerging CubeSat Programs: Operational Experience from Nepal's Slippers2Sat Mission.''
+  \item ``Design and Development of Nepal's First Compact, Low-Cost, Low-Power, and Modular 0.5U Drag Sail System as NepaliSat-2's Primary Payload.''
+  \item ``NepaliSat-2: A Framework for Institutional Knowledge Retention and Sustainable Space Capacity in Nepal.''
+  \item ``Lessons Learned from Munal and S2S: Systematic Knowledge Transfer in Nepal's CubeSat Program.''
+  \item ``Bridging Space and Community: Nepal's Indigenous Youth Pioneering CubeSat Technology for Flood, Drought, and Earthquake Resilience.''
+  \item ``Slippers2Sat Middle School CubeSat Project: Empowering Nepal's Marginalized Youth for a Spacefaring Future.''
+  \item ``Nepal's Journey to Stars: Inspiring Marginalized Youth to Explore Space.''
+  \item ``Prasta Nepali: A Transformer-Based Approach for Automated Nepali Grammar (Byakaran) Error Detection and Correction.''
+\end{enumerate}
+
+% ------------------------------------------------------------------------------
+% TECHNICAL SKILLS
+% ------------------------------------------------------------------------------
+\section{Technical Skills}
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+  \textbf{Languages \& HDLs:} & C, Embedded C, C++, Python, Verilog, SystemVerilog, RISC-V Assembly, MATLAB \\
+  \textbf{Embedded \& RTOS:} & NuttX RTOS, STM32 development, Dual-core AMP, Interrupt handling, Peripheral drivers, Multithreading, Semaphores, Ring buffers, IPCC, LittleFS \\
+  \textbf{Digital Design:} & RISC-V RV32I architecture, Single-cycle \& 5-stage pipelined processor design, Memory-mapped I/O, Hardware--software co-design, FPGA verification, ASIC design flow fundamentals \\
+  \textbf{FPGA, ASIC \& EDA:} & AMD/Xilinx Vivado, OpenLane / OpenROAD, GTKWave, Cocotb, Icarus Verilog, Tiny Tapeout GF180MCU \\
+  \textbf{RF \& SDR:} & CW, GFSK, GMSK, QPSK, AX.25, G3RUH, Digital video transmission, RF signal analysis; GNU Radio Companion, Pluto+ SDR, RTL-SDR, SDRangel, SDR++, SDR Console, Direwolf, HS Modem \\
+  \textbf{Hardware Platforms:} & STM32WL55, STM32F427, STM32F103, AMD/Xilinx Kria KV260, Raspberry Pi, OpenMV H7 Plus, PNI RM3100 \\
+  \textbf{Interfaces:} & UART, SPI, I2C, GPIO, ADC, IPCC, AX.25 \\
+  \textbf{PCB, CAD \& Tools:} & Multilayer PCB design (up to 6-layer), Autodesk Fusion 360, STM32CubeIDE, VS Code, PuTTY, Minicom, CuteCom, ScriptCommunicator \\
+\end{tabularx}
+
+% ------------------------------------------------------------------------------
+% OUTREACH, TEACHING & LEADERSHIP
+% ------------------------------------------------------------------------------
+\section{Outreach, Teaching \& Leadership}
+\begin{itemize}
+  \item \textbf{S2S-2 Community Satellite Education Program (APN):} Supported educational and technical initiatives providing 1--3 year scholarships and practical satellite technology training to Grade 7--8 students from marginalized, economically disadvantaged, and Indigenous communities across Nepal.
+  \item \textbf{Amateur Radio \& Satellite Bootcamps (2024):} Supported the Senior S2S-2 Team from APN in organizing hands-on workshops in Bardibas and Surkhet introducing students to amateur radio, satellite communications, and space technology.
+  \item \textbf{E-Cube Training \& University Workshops:} Delivered practical space technology and electronics training to secondary school students in Dharan, Nepal, and conducted university-level technical sessions at Khwopa Engineering College.
+  \item \textbf{CubeSat Mentoring:} Mentored student teams in embedded systems, PCB soldering, and CubeSat avionics to support sustainable technical knowledge transfer.
+\end{itemize}
+
+% ------------------------------------------------------------------------------
+% LANGUAGES
+% ------------------------------------------------------------------------------
+\section{Languages}
+\textbf{Nepali} (Native) $\cdot$ \textbf{Eastern Magar} (Native) $\cdot$ \textbf{English} (Professional \& Academic) $\cdot$ \textbf{Hindi} (Fluent)
+
+\end{document}

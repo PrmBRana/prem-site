@@ -1,0 +1,576 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Curriculum Vitae — Prem Bahadur Rana</title>
+  <meta name="description" content="Academic Curriculum Vitae of Prem Bahadur Rana for graduate admissions in Electrical and Computer Engineering.">
+  <link rel="icon" type="image/png" href="images/favicon1.png">
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background: #1f242d;
+      color: #111827;
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 10.5pt;
+      line-height: 1.48;
+      padding: 1.5rem 1rem 3rem;
+    }
+
+    .toolbar {
+      max-width: 820px;
+      margin: 0 auto 1rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      font-size: 0.88rem;
+    }
+
+    .toolbar a,
+    .toolbar button {
+      color: #d5dbe3;
+      background: #262c37;
+      border: 1px solid #434c5e;
+      padding: 0.4rem 0.85rem;
+      border-radius: 4px;
+      text-decoration: none;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: inherit;
+    }
+
+    .toolbar a:hover,
+    .toolbar button:hover {
+      border-color: #20d68e;
+      color: #20d68e;
+    }
+
+    .toolbar button {
+      background: #20d68e;
+      border-color: #20d68e;
+      color: #161a21;
+      font-weight: 600;
+    }
+
+    .toolbar button:hover {
+      background: #4be3a5;
+      border-color: #4be3a5;
+      color: #161a21;
+    }
+
+    .toolbar-actions {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+    }
+
+    .cv-page {
+      max-width: 820px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #d1d5db;
+      padding: 2.5rem 2.75rem;
+    }
+
+    .cv-header {
+      text-align: center;
+      padding-bottom: 0.85rem;
+      border-bottom: 1.5px solid #111827;
+      margin-bottom: 1.15rem;
+    }
+
+    .cv-header h1 {
+      font-size: 19pt;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 0.2rem;
+    }
+
+    .cv-subtitle {
+      font-size: 10.5pt;
+      color: #374151;
+      margin-bottom: 0.4rem;
+    }
+
+    .cv-contact {
+      font-size: 9.5pt;
+      color: #1f2937;
+      line-height: 1.5;
+    }
+
+    .cv-contact a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+
+    .cv-contact a:hover {
+      text-decoration: underline;
+    }
+
+    section {
+      margin-bottom: 1.1rem;
+    }
+
+    section:last-child {
+      margin-bottom: 0;
+    }
+
+    h2 {
+      font-size: 11pt;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      border-bottom: 1px solid #374151;
+      padding-bottom: 0.15rem;
+      margin-bottom: 0.55rem;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    h3 {
+      font-size: 10.3pt;
+      font-weight: 700;
+      margin-top: 0.55rem;
+      margin-bottom: 0.2rem;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    p {
+      margin-bottom: 0.45rem;
+      text-align: left;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    .row-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    .row-title {
+      font-weight: 700;
+      font-size: 10.5pt;
+    }
+
+    .row-date {
+      font-size: 9.8pt;
+      color: #374151;
+      white-space: nowrap;
+    }
+
+    .row-sub {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 1rem;
+      font-style: italic;
+      font-size: 10pt;
+      color: #374151;
+      margin-bottom: 0.25rem;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    .entry {
+      margin-bottom: 0.65rem;
+    }
+
+    .entry:last-child {
+      margin-bottom: 0;
+    }
+
+    ul, ol {
+      padding-left: 1.35rem;
+      margin-top: 0.15rem;
+      margin-bottom: 0.45rem;
+    }
+
+    li {
+      margin-bottom: 0.22rem;
+    }
+
+    .pub-subheading {
+      font-weight: 700;
+      font-size: 10pt;
+      margin-top: 0.45rem;
+      margin-bottom: 0.2rem;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    .pub-list {
+      padding-left: 1.55rem;
+    }
+
+    .pub-list li {
+      margin-bottom: 0.28rem;
+    }
+
+    .skills-grid {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    .skills-grid th {
+      text-align: left;
+      vertical-align: top;
+      width: 205px;
+      padding: 0.18rem 0.75rem 0.18rem 0;
+      font-weight: 700;
+      font-size: 9.8pt;
+    }
+
+    .skills-grid td {
+      vertical-align: top;
+      padding: 0.18rem 0;
+      font-size: 9.8pt;
+    }
+
+    .proj-meta {
+      font-size: 9.4pt;
+      color: #374151;
+      font-style: italic;
+      margin-bottom: 0.2rem;
+    }
+
+    a {
+      color: #1d4ed8;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 680px) {
+      .cv-page {
+        padding: 1.5rem 1.25rem;
+      }
+
+      .row-head,
+      .row-sub {
+        flex-direction: column;
+        gap: 0.1rem;
+      }
+
+      .skills-grid th,
+      .skills-grid td {
+        display: block;
+        width: 100%;
+      }
+    }
+
+    @media print {
+      @page {
+        size: A4;
+        margin: 14mm 16mm;
+      }
+
+      body {
+        background: #ffffff;
+        padding: 0;
+        font-size: 9.8pt;
+        line-height: 1.42;
+      }
+
+      .toolbar {
+        display: none !important;
+      }
+
+      .cv-page {
+        max-width: none;
+        border: none;
+        padding: 0;
+      }
+
+      a {
+        color: #111827;
+        text-decoration: none;
+      }
+
+      .entry,
+      .project-block {
+        page-break-inside: avoid;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="toolbar">
+    <a href="index.html">&larr; Back to Portfolio</a>
+    <div class="toolbar-actions">
+      <a href="Prem_Bahadur_Rana_CV.tex" download>Download LaTeX (.tex)</a>
+      <button type="button" onclick="window.print()">Print / Save as PDF</button>
+    </div>
+  </div>
+
+  <main class="cv-page">
+
+    <!-- Header -->
+    <header class="cv-header">
+      <h1>Prem Bahadur Rana</h1>
+      <div class="cv-subtitle">Electronics and Communication Engineer &middot; Embedded Systems &middot; RISC-V &middot; FPGA/ASIC &middot; CubeSat Avionics</div>
+      <div class="cv-contact">
+        Kathmandu, Nepal &nbsp;|&nbsp; +977 9761777906 &nbsp;|&nbsp;
+        <a href="mailto:prembdrana999@gmail.com">prembdrana999@gmail.com</a><br>
+        Website: <a href="https://premrana.com.np/">premrana.com.np</a> &nbsp;|&nbsp;
+        GitHub: <a href="https://github.com/PrmBRana">github.com/PrmBRana</a> &nbsp;|&nbsp;
+        LinkedIn: <a href="https://linkedin.com/in/prem-bahadur-r-a9726a176">in/prem-bahadur-r-a9726a176</a> &nbsp;|&nbsp;
+        ResearchGate: <a href="https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf">Prem-Bahadur-Rana</a> &nbsp;|&nbsp;
+        S2S-2 Project: <a href="https://s2s2.antarikchya.org.np/">s2s2.antarikchya.org.np</a>
+      </div>
+    </header>
+
+    <!-- Research Objective / Profile -->
+    <section>
+      <h2>Profile &amp; Academic Objective</h2>
+      <p>
+        Electronics and Communication Engineering graduate (2023) with approximately three years of research and engineering experience in embedded systems, CubeSat avionics, digital hardware design, and RF/SDR communications at Antarikchya Pratisthan Nepal (APN). Experienced in NuttX RTOS flight firmware, dual-core STM32 architectures, Verilog RTL design (five-stage pipelined RV32I RISC-V processor validated on FPGA and submitted to a Tiny Tapeout GF180MCU ASIC shuttle), and software-defined radio links. Seeking admission to a research-oriented, thesis-based Master's program in Electrical and Computer Engineering focusing on RISC-V processor architecture, wireless baseband SoC design, FPGA/ASIC systems, embedded systems, and satellite electronics.
+      </p>
+    </section>
+
+    <!-- Research Interests -->
+    <section>
+      <h2>Research Interests</h2>
+      <p>
+        RISC-V Processor Architecture and Custom SoC Design &middot; Wireless Baseband SoC and Digital Signal Processing &middot; FPGA-Based Digital Systems and ASIC Design &middot; Embedded Systems and Real-Time Operating Systems (RTOS) &middot; Satellite Avionics and On-Board Computer Development &middot; RF Communications and Software-Defined Radio (SDR) &middot; VLSI Design and Hardware–Software Co-Design.
+      </p>
+    </section>
+
+    <!-- Education -->
+    <section>
+      <h2>Education</h2>
+      <div class="entry">
+        <div class="row-head">
+          <span class="row-title">Khwopa Engineering College, Purbanchal University</span>
+          <span class="row-date">2018 – 2023</span>
+        </div>
+        <div class="row-sub">
+          <span>Bachelor of Engineering (B.E.) in Electronics and Communication Engineering</span>
+          <span>Bhaktapur, Nepal</span>
+        </div>
+        <p>CGPA: 3.22 / 4.00</p>
+      </div>
+
+      <div class="entry">
+        <div class="row-head">
+          <span class="row-title">Grammar Public Secondary School</span>
+          <span class="row-date">Aug 2016 – Jul 2018</span>
+        </div>
+        <div class="row-sub">
+          <span>Higher Secondary Education (+2 Science)</span>
+          <span>Kathmandu, Nepal</span>
+        </div>
+        <p>CGPA: 3.10 / 4.00</p>
+      </div>
+    </section>
+
+    <!-- Research & Engineering Experience -->
+    <section>
+      <h2>Research &amp; Engineering Experience</h2>
+      <div class="row-head">
+        <span class="row-title">Antarikchya Pratisthan Nepal (APN) / Nepal Space Foundation</span>
+        <span class="row-date">2023 – Present</span>
+      </div>
+      <div class="row-sub">
+        <span>Space Technology and Embedded Systems Engineer</span>
+        <span>Kathmandu, Nepal</span>
+      </div>
+
+      <h3>1. Slippers2Sat 1U CubeSat — Magnetometer Payload &amp; Avionics</h3>
+      <ul>
+        <li>Developed a non-boom quad-magnetometer payload integrating four PNI RM3100 sensors (12 measurement channels) for seismo-electromagnetic wave observation.</li>
+        <li>Implemented magnetometer calibration, thin-shell sensor configuration, and Undetermined Blind Source Separation (UBSS) processing to suppress internal spacecraft magnetic interference.</li>
+        <li>Wrote embedded C and Python firmware for sensor acquisition and data processing, and designed PCBs (up to 6-layer) and mechanical enclosures in Autodesk Fusion 360.</li>
+        <li>Contributed to establishing the low-cost Slippers2Sat satellite assembly cleanroom with custom Fan Filter Units (FFU) at Navodaya Space Systems Laboratory (SSL).</li>
+      </ul>
+
+      <h3>2. S2S-2 CubeSat — On-Board Computer &amp; Communication Subsystems</h3>
+      <ul>
+        <li>Developed multitasking flight firmware in C using NuttX RTOS (threads, semaphores, message passing, and ring buffers) for STM32-based satellite avionics.</li>
+        <li>Architected dual-core STM32WL55 (ARM Cortex-M4 and Cortex-M0+) firmware using Inter-Processor Communication Controller (IPCC) signaling and shared-memory ring buffers.</li>
+        <li>Integrated magnetometers, gyroscopes, and environmental sensors with external Flash memory (LittleFS storage), watchdog recovery mechanisms, and UART, SPI, I2C, GPIO, and ADC interfaces.</li>
+        <li>Supported communication-board firmware bring-up and end-to-end satellite–ground-station integration.</li>
+      </ul>
+
+      <h3>3. Satellite RF Communications &amp; Ground Station Development</h3>
+      <ul>
+        <li>Implemented and tested CW Morse beacon, GFSK, and GMSK modulation schemes on STM32WL55 with AX.25 packet framing, G3RUH scrambling, and two-way satellite–ground-station command/data exchange.</li>
+        <li>Built end-to-end QPSK digital amateur television and digital video transmission links using Pluto+ SDR, RTL-SDR, GNU Radio, and FFmpeg.</li>
+        <li>Analyzed RF signal quality and verified telemetry reception using spectrum analyzers, SDRangel, SDR++, Direwolf, and HS Modem.</li>
+      </ul>
+
+      <h3>4. STM32-Based Embedded Systems Development</h3>
+      <ul>
+        <li>Engineered a custom STM32F427 embedded platform running NuttX RTOS with an OpenMV H7 Plus camera data pipeline over SPI/UART and ring-buffer inter-process communication.</li>
+        <li>Developed peripheral drivers, storage integration, and STM32F103 firmware for quad-magnetometer acquisition boards.</li>
+      </ul>
+    </section>
+
+    <!-- Selected Projects -->
+    <section>
+      <h2>Selected Research &amp; Engineering Projects</h2>
+
+      <div class="entry project-block">
+        <div class="row-head">
+          <span class="row-title">Five-Stage Pipelined RV32I RISC-V Processor</span>
+          <span class="row-date">Verilog &middot; FPGA &middot; GF180MCU ASIC</span>
+        </div>
+        <ul>
+          <li>Designed a single-cycle RV32I processor and extended it to a five-stage pipelined architecture with complete datapath, control logic, and memory-mapped UART, SPI, and GPIO peripherals.</li>
+          <li>Implemented bootloader/programming support and verified instruction execution using RISC-V assembly test programs in GTKWave and Cocotb.</li>
+          <li>Validated LED and UART operation on an AMD/Xilinx Kria KV260 FPGA platform and submitted the design to the Tiny Tapeout GF180MCU ASIC shuttle (<a href="https://tinytapeout.com/chips/ttgf26a/tt_um_prem_pipeline_test">tinytapeout.com/chips/ttgf26a/tt_um_prem_pipeline_test</a>).</li>
+        </ul>
+      </div>
+
+      <div class="entry project-block">
+        <div class="row-head">
+          <span class="row-title">Satellite-on-Chip: Low-Power RISC-V Microcontroller for CubeSat Attitude Determination</span>
+          <span class="row-date">RISC-V &middot; Verilog &middot; Embedded Systems</span>
+        </div>
+        <ul>
+          <li>Researched a compact, low-power RV32 RISC-V microcontroller architecture tailored for CubeSat attitude determination and sensor interfacing.</li>
+          <li>Investigated hardware–software co-design integrating custom programmable digital hardware with attitude sensing for small-satellite avionics.</li>
+        </ul>
+      </div>
+
+      <div class="entry project-block">
+        <div class="row-head">
+          <span class="row-title">STM32WL55 Dual-Core Satellite Communication System</span>
+          <span class="row-date">STM32WL55JC1 / JC2 &middot; Cortex-M4 / M0+</span>
+        </div>
+        <ul>
+          <li>Built dual-core communication firmware leveraging IPCC signaling and shared-memory ring buffers for CW, GFSK, and GMSK command/telemetry links.</li>
+          <li>Verified RF transmission and reception between satellite and ground-station hardware using SDR receivers and spectrum analysis tools.</li>
+        </ul>
+      </div>
+
+      <div class="entry project-block">
+        <div class="row-head">
+          <span class="row-title">Pluto+ SDR-Based Digital Video Communication</span>
+          <span class="row-date">Pluto+ SDR &middot; RTL-SDR V3/V4 &middot; GNU Radio &middot; FFmpeg</span>
+        </div>
+        <ul>
+          <li>Implemented an end-to-end QPSK digital video transmission system using FFmpeg (H.264 video encoding and MPEG-TS generation) and GNU Radio.</li>
+          <li>Transmitted RF video streams via Pluto+ SDR and performed reception, decoding, and signal analysis with RTL-SDR and SDRangel.</li>
+        </ul>
+      </div>
+
+      <div class="entry project-block">
+        <div class="row-head">
+          <span class="row-title">Fresh and Rotten Fruit Detection and Automated Sorting System</span>
+          <span class="row-date">Raspberry Pi &middot; Python &middot; CNN &middot; YOLO</span>
+        </div>
+        <ul>
+          <li>Developed CNN classification and YOLO-based object detection pipelines for distinguishing fresh and rotten produce (apples and tomatoes).</li>
+          <li>Integrated real-time computer vision inference with servo and stepper motor control for automated mechanical sorting.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Publications -->
+    <section>
+      <h2>Publications (<a href="https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf">ResearchGate Profile</a>)</h2>
+
+      <div class="pub-subheading">First-Author Publications</div>
+      <ol class="pub-list">
+        <li><strong>P. B. Rana</strong>, et al., "Towards Satellite-on-Chip: Nepal's Development of a Low-Power RISC-V RV32 Microcontroller for Attitude Determination in CubeSat," <em>International Astronautical Congress (IAC)</em>. [<a href="https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf">ResearchGate</a>]</li>
+        <li><strong>P. B. Rana</strong>, et al., "Detection of Seismo-Electromagnetic Waves Using Non-Boom Quad-Mag Technology on Nepal's 1U Slippers2Sat CubeSat." [<a href="https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf">ResearchGate</a>]</li>
+        <li><strong>P. B. Rana</strong>, et al., "Comparative Study of Object Detection Models for Fresh and Rotten Apples and Tomatoes: Faster R-CNN, DETR, YOLOv8 and YOLOv12S," DOI: <a href="https://www.researchgate.net/publication/392031828_Comparative_Study_of_Object_Detection_Models_for_Fresh_and_Rotten_Apples_and_Tomatoes_Faster_R-CNN_DETR_YOLOv8_and_YOLOv12S">10.13140/RG.2.2.14818.03521</a>.</li>
+        <li><strong>P. B. Rana</strong>, et al., "Recognition and Separation of Fresh and Rotten Fruits Using YOLO Algorithm," DOI: <a href="https://www.researchgate.net/publication/379986263_Recognition_and_separation_of_fresh_and_rotten_fruits_using_YOLO_algorithm">10.13140/RG.2.2.30219.09762</a>.</li>
+      </ol>
+
+      <div class="pub-subheading">Co-Authored Publications</div>
+      <ol class="pub-list" start="5">
+        <li>"Design and Demonstration of a Novel On-Chip Digipeater for Disaster Communication in Nepal's Middle School 1U CubeSat, Slippers2Sat." [<a href="https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf">ResearchGate</a>]</li>
+        <li>"Improvement of Ground Segment Reliability in Emerging CubeSat Programs: Operational Experience from Nepal's Slippers2Sat Mission." [<a href="https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf">ResearchGate</a>]</li>
+        <li>"Design and Development of Nepal's First Compact, Low-Cost, Low-Power, and Modular 0.5U Drag Sail System as NepaliSat-2's Primary Payload." [<a href="https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf">ResearchGate</a>]</li>
+        <li>"NepaliSat-2: A Framework for Institutional Knowledge Retention and Sustainable Space Capacity in Nepal." [<a href="https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf">ResearchGate</a>]</li>
+        <li>"Lessons Learned from Munal and S2S: Systematic Knowledge Transfer in Nepal's CubeSat Program." [<a href="https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf">ResearchGate</a>]</li>
+        <li>"Bridging Space and Community: Nepal's Indigenous Youth Pioneering CubeSat Technology for Flood, Drought, and Earthquake Resilience." [<a href="https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf">ResearchGate</a>]</li>
+        <li>"Slippers2Sat Middle School CubeSat Project: Empowering Nepal's Marginalized Youth for a Spacefaring Future." [<a href="https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf">ResearchGate</a>]</li>
+        <li>"Nepal's Journey to Stars: Inspiring Marginalized Youth to Explore Space." [<a href="https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf">ResearchGate</a>]</li>
+        <li>"Prasta Nepali: A Transformer-Based Approach for Automated Nepali Grammar (Byakaran) Error Detection and Correction." [<a href="https://www.researchgate.net/profile/Prem-Bahadur-Rana?ev=hdr_xprf">ResearchGate</a>]</li>
+      </ol>
+    </section>
+
+    <!-- Technical Skills -->
+    <section>
+      <h2>Technical Skills</h2>
+      <table class="skills-grid">
+        <tbody>
+          <tr>
+            <th>Languages &amp; HDLs</th>
+            <td>C, Embedded C, C++, Python, Verilog, SystemVerilog, RISC-V Assembly, MATLAB</td>
+          </tr>
+          <tr>
+            <th>Embedded Systems &amp; RTOS</th>
+            <td>NuttX RTOS, STM32 development, Dual-core AMP, Interrupt handling, Peripheral drivers, Multithreading, Semaphores, Ring buffers, IPCC, LittleFS</td>
+          </tr>
+          <tr>
+            <th>Digital Design &amp; Architecture</th>
+            <td>RISC-V RV32I architecture, Single-cycle &amp; 5-stage pipelined processor design, Memory-mapped I/O, Hardware–software co-design, FPGA verification, ASIC design flow fundamentals</td>
+          </tr>
+          <tr>
+            <th>FPGA, ASIC &amp; EDA Tools</th>
+            <td>AMD/Xilinx Vivado, OpenLane / OpenROAD, GTKWave, Cocotb, Icarus Verilog, Tiny Tapeout GF180MCU</td>
+          </tr>
+          <tr>
+            <th>RF, SDR &amp; Communications</th>
+            <td>CW, GFSK, GMSK, QPSK, AX.25, G3RUH, Digital video transmission, RF signal analysis; GNU Radio Companion, Pluto+ SDR, RTL-SDR, SDRangel, SDR++, SDR Console, Direwolf, HS Modem</td>
+          </tr>
+          <tr>
+            <th>Hardware Platforms</th>
+            <td>STM32WL55, STM32F427, STM32F103, AMD/Xilinx Kria KV260, Raspberry Pi, OpenMV H7 Plus, PNI RM3100</td>
+          </tr>
+          <tr>
+            <th>Interfaces &amp; Protocols</th>
+            <td>UART, SPI, I2C, GPIO, ADC, IPCC, AX.25</td>
+          </tr>
+          <tr>
+            <th>PCB, CAD &amp; Dev Tools</th>
+            <td>Multilayer PCB design (up to 6-layer), Autodesk Fusion 360, STM32CubeIDE, VS Code, PuTTY, Minicom, CuteCom, ScriptCommunicator</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Outreach, Teaching & Leadership -->
+    <section>
+      <h2>Outreach, Teaching &amp; Leadership</h2>
+      <ul>
+        <li><strong>S2S-2 Community Satellite Education Program (APN):</strong> Supported educational and technical activities providing 1–3 year scholarships and practical satellite engineering training for Grade 7–8 students from marginalized, economically disadvantaged, and Indigenous communities across Nepal.</li>
+        <li><strong>Amateur Radio &amp; Satellite Bootcamps (2024):</strong> Supported the Senior S2S-2 Team from APN in organizing hands-on Amateur Radio and Satellite Bootcamps in Bardibas and Surkhet introducing students to amateur radio, satellite communications, and space technology.</li>
+        <li><strong>E-Cube Training &amp; University Workshops:</strong> Delivered practical space technology and electronics training to secondary school students in Dharan, Nepal, and conducted university-level technical training sessions at Khwopa Engineering College.</li>
+        <li><strong>CubeSat Mentoring &amp; Technical Collaboration:</strong> Mentored student engineering teams in satellite electronics, embedded systems, and PCB assembly to support institutional knowledge transfer.</li>
+      </ul>
+    </section>
+
+    <!-- Languages -->
+    <section>
+      <h2>Languages</h2>
+      <p><strong>Nepali</strong> (Native) &middot; <strong>Eastern Magar</strong> (Native) &middot; <strong>English</strong> (Professional &amp; Academic) &middot; <strong>Hindi</strong> (Fluent)</p>
+    </section>
+
+  </main>
+
+</body>
+</html>
